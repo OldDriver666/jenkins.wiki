@@ -36,6 +36,6 @@ expect {
 expect "100%"
 expect eof
 
-
+http://localhost:8080/managesvr/heartbeat/check/abc
 
 
