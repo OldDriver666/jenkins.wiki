@@ -38,4 +38,12 @@ expect eof
 
 http://localhost:8080/managesvr/heartbeat/check/abc
 
+url:
+http://localhost:8080/managesvr/
+http://localhost:8080/xiaoyusvr/
+
+参数:
+FISE-UA
+FISE-AccessToken
+
 
